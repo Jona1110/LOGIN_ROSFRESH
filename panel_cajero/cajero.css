@@ -855,3 +855,44 @@ body {
     box-shadow: 0 2px 6px rgba(255, 118, 117, 0.4);
     transform: scale(1.08);
 }
+
+/* --- ADAPTACIÓN MÓVIL PARA EL MODAL DE INVENTARIO --- */
+@media (max-width: 600px) {
+    /* 1. Caja de agregar insumo: apilar input y botón */
+    .add-insumo-box {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .add-insumo-box button {
+        width: 100%;
+        justify-content: center;
+        padding: 12px;
+        font-size: 1rem;
+    }
+
+    /* 2. Tabla y botones de estado: ajustar tamaños para evitar scroll horizontal */
+    .history-table {
+        min-width: 100%; /* Quita el ancho forzado de 450px */
+    }
+    .history-table th, 
+    .history-table td {
+        padding: 10px 4px;
+        font-size: 0.8rem;
+    }
+    
+    /* Hacer los botones de estado ligeramente más compactos */
+    .status-segmented-control {
+        padding: 2px;
+        gap: 2px;
+    }
+    .seg-btn {
+        padding: 6px 8px;
+        font-size: 0.85rem;
+    }
+
+    /* Ajustar el botón de borrar */
+    .btn-delete-sale {
+        width: 26px;
+        height: 26px;
+    }
+}
